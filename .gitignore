@@ -1,0 +1,8 @@
+build/
+*.o
+*.bin
+*.so
+__pycache__/
+*.pyc
+.DS_Store
+*.log
